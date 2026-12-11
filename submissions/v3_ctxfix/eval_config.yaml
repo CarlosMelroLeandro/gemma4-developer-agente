@@ -1,0 +1,6 @@
+# Per-task budgets for Stage 1 inference (harness defaults: 60 min, 300 s per command).
+evaluation:
+  timeout_seconds: 300
+  max_tool_calls: 60
+  max_time_minutes: 30
+  max_turns: 200

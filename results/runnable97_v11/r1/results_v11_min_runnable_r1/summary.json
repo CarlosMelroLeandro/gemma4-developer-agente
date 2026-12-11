@@ -1,0 +1,32 @@
+{
+  "run_name": "v11_min_runnable_r1",
+  "tasks_planned": 97,
+  "tasks_run": 97,
+  "resolved": 21,
+  "resolution_rate_on_run": 0.2165,
+  "resolved_runnable": 21,
+  "runnable_tasks_run": 97,
+  "blocked_tasks_run": 0,
+  "empty_patches": 40,
+  "errors": 68,
+  "by_repo": {
+    "Textualize/rich": {
+      "sum": 9,
+      "count": 48
+    },
+    "encode/httpx": {
+      "sum": 0,
+      "count": 1
+    },
+    "fastapi/fastapi": {
+      "sum": 11,
+      "count": 35
+    },
+    "psf/requests": {
+      "sum": 1,
+      "count": 13
+    }
+  },
+  "mean_tool_calls": 15.5,
+  "mean_duration_s": 226.3
+}

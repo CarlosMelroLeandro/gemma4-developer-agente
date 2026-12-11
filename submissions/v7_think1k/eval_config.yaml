@@ -1,0 +1,9 @@
+# Per-task budgets for Stage 1 inference (harness defaults: 60 min, 300 s per command).
+# v6: 4 min is the largest integer cap that keeps the worst case inside the 12 h limit:
+# 130 tasks * (4 + 0.5 setup) + 20 min vLLM start = 605 min = 84% of 720 (assumes ~130 hidden tasks, 0.5 min setup, 20 min start;
+# 5 min would give 735 min = 102%). Edits on disk are kept when the session stops, so the prompt asks for a first edit before half the time.
+evaluation:
+  timeout_seconds: 120
+  max_tool_calls: 60
+  max_time_minutes: 4
+  max_turns: 100

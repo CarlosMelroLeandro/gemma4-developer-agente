@@ -1,0 +1,88 @@
+{
+ "pool_eligible_trajectories": 5564,
+ "kept_trajectories": 114,
+ "kept_samples": 407,
+ "total_tokens": 2992435,
+ "by_kind": {
+  "first": 114,
+  "edit": 114,
+  "verify": 109,
+  "submit": 70
+ },
+ "sample_tokens": {
+  "min": 3535,
+  "mean": 7352,
+  "median": 7681,
+  "max": 11996
+ },
+ "completion_tokens": {
+  "min": 24,
+  "mean": 177,
+  "max": 1621
+ },
+ "top_repos": [
+  [
+   "joke2k/faker",
+   6
+  ],
+  [
+   "pydata/patsy",
+   6
+  ],
+  [
+   "dask/dask",
+   5
+  ],
+  [
+   "adrienverge/yamllint",
+   4
+  ],
+  [
+   "scanny/python-pptx",
+   4
+  ],
+  [
+   "seperman/deepdiff",
+   3
+  ],
+  [
+   "tox-dev/pipdeptree",
+   3
+  ],
+  [
+   "pallets/jinja",
+   3
+  ],
+  [
+   "pandas-dev/pandas",
+   3
+  ],
+  [
+   "paramiko/paramiko",
+   3
+  ],
+  [
+   "conan-io/conan",
+   3
+  ],
+  [
+   "mozilla/bleach",
+   2
+  ]
+ ],
+ "filters": {
+  "conversations": 8603,
+  "eligible": 5564,
+  "first_or_edit_turn_too_long": 748,
+  "full_over_ctx_but_used_partially": 2181,
+  "late_first_edit": 2176,
+  "no_verify_after_edit": 87,
+  "no_edit": 28
+ },
+ "packed": {
+  "trajectories": 329,
+  "tokens": 2995436,
+  "supervised_tokens": 601758,
+  "mean_tokens": 9105
+ }
+}

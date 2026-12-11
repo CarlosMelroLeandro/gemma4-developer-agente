@@ -1,0 +1,7 @@
+data/
+.venv*/
+Tools/
+*.zip
+*.safetensors
+__pycache__/
+*.ipynb

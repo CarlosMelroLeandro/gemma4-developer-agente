@@ -1,0 +1,8 @@
+# The analyzer runs as an AgentTool: no context compaction, and input + max_output_tokens must stay <= 32768.
+# It only writes a short report, so reserve far fewer output tokens than the root agent.
+temperature: 0.2
+top_p: 0.95
+max_output_tokens: 6144
+thinking_config:
+  thinking_budget: 2048
+  include_thoughts: true

@@ -1,0 +1,32 @@
+{
+  "run_name": "v12_think256_sub71_r1",
+  "tasks_planned": 71,
+  "tasks_run": 71,
+  "resolved": 18,
+  "resolution_rate_on_run": 0.2535,
+  "resolved_runnable": 18,
+  "runnable_tasks_run": 71,
+  "blocked_tasks_run": 0,
+  "empty_patches": 32,
+  "errors": 42,
+  "by_repo": {
+    "Textualize/rich": {
+      "sum": 8,
+      "count": 35
+    },
+    "encode/httpx": {
+      "sum": 0,
+      "count": 1
+    },
+    "fastapi/fastapi": {
+      "sum": 9,
+      "count": 29
+    },
+    "psf/requests": {
+      "sum": 1,
+      "count": 6
+    }
+  },
+  "mean_tool_calls": 18.3,
+  "mean_duration_s": 206.4
+}

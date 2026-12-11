@@ -1,0 +1,24 @@
+{
+  "run_name": "v7_think1k_kaggle_speed",
+  "tasks_planned": 8,
+  "tasks_run": 8,
+  "resolved": 7,
+  "resolution_rate_on_run": 0.875,
+  "resolved_runnable": 7,
+  "runnable_tasks_run": 8,
+  "blocked_tasks_run": 0,
+  "empty_patches": 1,
+  "errors": 1,
+  "by_repo": {
+    "Textualize/rich": {
+      "sum": 4,
+      "count": 5
+    },
+    "fastapi/fastapi": {
+      "sum": 3,
+      "count": 3
+    }
+  },
+  "mean_tool_calls": 15.8,
+  "mean_duration_s": 186.2
+}

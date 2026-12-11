@@ -1,0 +1,8 @@
+# v3: max_output_tokens lowered from 16384 to 8192. input + max_output_tokens must stay <= 32768 (vLLM max_model_len),
+# and with 16384 reserved every request whose prompt crossed 16384 tokens failed (5 of 30 dev tasks in v2).
+temperature: 0.2
+top_p: 0.95
+max_output_tokens: 8192
+thinking_config:
+  thinking_budget: 4096
+  include_thoughts: true

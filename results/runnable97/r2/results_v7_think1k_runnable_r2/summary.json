@@ -1,0 +1,32 @@
+{
+  "run_name": "v7_think1k_runnable_r2",
+  "tasks_planned": 97,
+  "tasks_run": 97,
+  "resolved": 24,
+  "resolution_rate_on_run": 0.2474,
+  "resolved_runnable": 24,
+  "runnable_tasks_run": 97,
+  "blocked_tasks_run": 0,
+  "empty_patches": 55,
+  "errors": 61,
+  "by_repo": {
+    "Textualize/rich": {
+      "sum": 12,
+      "count": 48
+    },
+    "encode/httpx": {
+      "sum": 0,
+      "count": 1
+    },
+    "fastapi/fastapi": {
+      "sum": 11,
+      "count": 35
+    },
+    "psf/requests": {
+      "sum": 1,
+      "count": 13
+    }
+  },
+  "mean_tool_calls": 16.1,
+  "mean_duration_s": 217.2
+}

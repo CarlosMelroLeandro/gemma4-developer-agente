@@ -1,0 +1,11 @@
+# v11_min: same as v7_think1k except prompts/system.md (short prompt, 4 hard rules) to test whether the long v7 prompt adds value.
+# v7: thinking_budget lowered from 4096 to 1024 (measured 7, 8, 6 resolved on dev30 vs 5 for v6; noise about +-1-2).
+# include_thoughts false keeps reasoning on and only strips the thoughts from the response and the history.
+# v3: max_output_tokens lowered from 16384 to 8192. input + max_output_tokens must stay <= 32768 (vLLM max_model_len),
+# and with 16384 reserved every request whose prompt crossed 16384 tokens failed (5 of 30 dev tasks in v2).
+temperature: 0.2
+top_p: 0.95
+max_output_tokens: 8192
+thinking_config:
+  thinking_budget: 1024
+  include_thoughts: false

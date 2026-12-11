@@ -1,0 +1,58 @@
+real traces: 62
+
+A. prompt tokens, vLLM (real) vs our render: n=120
+  trace_fastapi_11194.json     step  1  vllm=  5869  ours=  5795  diff=-74
+  trace_fastapi_11194.json     step  5  vllm=  8236  ours=  8174  diff=-62
+  trace_fastapi_11194.json     step  8  vllm= 13292  ours= 13230  diff=-62
+  trace_fastapi_11194.json     step  9  vllm= 14508  ours= 14446  diff=-62
+  trace_fastapi_11355.json     step  1  vllm=  4479  ours=  4405  diff=-74
+  trace_fastapi_11355.json     step  4  vllm=  4885  ours=  4811  diff=-74
+  trace_fastapi_11355.json     step 12  vllm=  8346  ours=  8272  diff=-74
+  trace_fastapi_11355.json     step 15  vllm=  9517  ours=  9443  diff=-74
+  trace_fastapi_13537.json     step  0  vllm=  4711  ours=  4637  diff=-74
+  trace_fastapi_13537.json     step  1  vllm=  4830  ours=  4756  diff=-74
+  trace_fastapi_13537.json     step  3  vllm=  6100  ours=  6026  diff=-74
+  trace_fastapi_13537.json     step  9  vllm=  9288  ours=  9214  diff=-74
+  diff min/median/max: -235 -74 2512
+
+B. structure
+  args edit_file            real=[('.?/;', ']*)",\',old_string', 'filepath', 'new_string'), ('filepath', 'if title_text is not None', 'new_string'), ('filepath', 'new_string'), ('filepath', 'new_string', 'old_string')]  ours=[('filepath', 'new_string', 'old_string')]
+  args get_status           real=[()]  ours=[]
+  args read_file            real=[('end_line', 'filepath', 'start_line'), ('filepath',), ('filepath', 'start_line')]  ours=[('end_line', 'filepath', 'start_line'), ('filepath',)]
+  args run_command          real=[('command',)]  ours=[('command',)]
+  args submit_patch         real=[()]  ours=[()]
+  args write_file           real=[('content', 'filepath')]  ours=[('content', 'filepath')]
+  resp ('edit_file', 'error', 'FileEditError')                 real=[('error_message', 'error_type', 'status')]  ours=[('error_message', 'error_type', 'status')]
+  resp ('edit_file', 'ok', None)                               real=[('diff', 'filepath', 'is_truncated', 'occurrences', 'status', 'strategy')]  ours=[('diff', 'filepath', 'is_truncated', 'occurrences', 'status', 'strategy')]
+  resp ('edit_file', None, None)                               real=[('error',)]  ours=[]
+  resp ('get_status', 'ok', None)                              real=[('agent_elapsed_seconds', 'command_timeout_seconds', 'max_time_minutes', 'max_tool_calls', 'max_turns', 'patch_size', 'patch_submitted', 'status', 'time_seconds_remaining', 'tool_calls_remaining', 'tool_calls_used')]  ours=[]
+  resp ('read_file', 'error', 'FileReadError')                 real=[('error_message', 'error_type', 'status')]  ours=[]
+  resp ('read_file', 'ok', None)                               real=[('content', 'end_line', 'filepath', 'is_truncated', 'start_line', 'status', 'total_lines')]  ours=[('content', 'end_line', 'filepath', 'is_truncated', 'start_line', 'status', 'total_lines')]
+  resp ('run_command', 'error', 'CommandError')                real=[('budget_warning', 'details', 'error_message', 'error_type', 'status'), ('details', 'error_message', 'error_type', 'status')]  ours=[('details', 'error_message', 'error_type', 'status')]
+  resp ('run_command', 'ok', None)                             real=[('exit_code', 'status', 'stderr', 'stdout')]  ours=[('exit_code', 'status', 'stderr', 'stdout')]
+  resp ('submit_patch', 'ok', None)                            real=[('files_changed', 'patch_size', 'status')]  ours=[('files_changed', 'patch_size', 'status')]
+  resp ('write_file', 'error', 'FileWriteError')               real=[('error_message', 'error_type', 'status')]  ours=[]
+  resp ('write_file', 'ok', None)                              real=[('filepath', 'size', 'status')]  ours=[('filepath', 'size', 'status')]
+
+C. 20 samples
+   sqlfluff__sqlfluff.50a1c4b6.func_pm_ctrl_shuffle submit 10791 24 ok
+   marshmallow-code__apispec.8b421526.24.y522k5tc#1 submit 9603 24 ok
+   python-hyper__h11.bed0dd4a.combine_file__bxhryay first 3981 81 ok
+   theskumar__python-dotenv.2b8635b7.pr_456.1j1w13d verify 10358 158 ok
+   jd__tenacity.0d40e76f.134.h9dnnfxj#14 submit 7363 24 ok
+   pallets__jinja.ada0a9a6.func_pm_ctrl_invert_if__ submit 10980 24 ok
+   andialbrecht__sqlparse.e57923b3.lm_rewrite__6nm9 edit 5888 653 ok
+   Suor__funcy.207a7810.func_pm_op_change__vt0hxx5a edit 8221 834 ok
+   adrienverge__yamllint.8513d9b9.pr_572.wnb2vk53#1 submit 9764 24 ok
+   pydata__patsy.a5d16484.func_pm_ctrl_invert_if__b verify 6817 58 ok
+   buriy__python-readability.40256f40.func_pm_op_sw edit 6160 189 ok
+   facelessuser__soupsieve.a8080d97.func_pm_remove_ verify 8773 184 ok
+   iterative__dvc.1d6ea681.func_pm_ctrl_invert_if__ first 3774 93 ok
+   kayak__pypika.1c9646f0.lm_rewrite__v8g1lwrw.f44m first 4117 95 ok
+   Suor__funcy.207a7810.lm_rewrite__s4m5gfwj.zh8u8q first 3680 74 ok
+   chardet__chardet.9630f238.func_pm_remove_assign_ first 3567 99 ok
+   seperman__deepdiff.ed252022.func_pm_class_rm_fun first 3704 104 ok
+   adrienverge__yamllint.8513d9b9.pr_572.wm54zx4z#0 first 3735 78 ok
+   tox-dev__pipdeptree.c31b6418.31.75fzqosi#5 verify 5360 106 ok
+   PyCQA__flake8.cf1542ce.func_pm_ctrl_invert_if__z submit 8588 24 ok
+  samples with errors: 0 / 20
