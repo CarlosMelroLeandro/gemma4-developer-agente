@@ -30,6 +30,7 @@ This is not a winning entry. The value of the repo is the record of what did and
 - Emitting an edit within the budget is the dominant loss: about half of the runs never edit, and that is a property of the task (36 of 71 tasks never edit in three of three runs).
 - Cheap levers (prompt rules, a lower thinking budget, a shell edit route, the harness budget warning, two adapters) did not beat the control under a paired-by-task protocol with rules fixed in advance.
 - The public Docker image resolves the gold patch for only 52 of 129 tasks, which explains much of the gap between local and official scores.
+- We did not audit the scorer. The first-place write-up reports that the submitted patch could influence the pytest report the harness reads, so leaderboard positions (ours included) are not a clean measure of agent quality. See section 9 of `paper/paper.md`.
 - Run-to-run noise is large (control: 21, 24, 22 resolved on 97 tasks), so one run only shows a large loss; a gain needs three runs.
 
 ## Not included
