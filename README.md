@@ -6,9 +6,9 @@ Our entry (team **mellean**) for the Kaggle competition `gemma-4-developer-agent
 
 | | |
 |---|---|
-| Final private leaderboard | **rank 4609**, score **0.12** |
+| Final private leaderboard | **rank 4609**, score **0.12** (`v7_think1k`; public 0.08) |
 | Movement from the public leaderboard | up **1337** places |
-| Submissions | 5 scored/attempted in the last month (the first four failed with notebook timeouts or Kaggle errors, see `results/runs.md`) |
+| Scored submissions | `v6_bundle` 0.05, `v7_think1k` **0.12**, `v15_budgetwarn` 0.10 (private). Four earlier ones failed with notebook timeouts or Kaggle errors, see `results/runs.md`. |
 
 This is not a winning entry. The value of the repo is the record of what did and did not work, with the measurements behind it.
 
@@ -16,7 +16,7 @@ This is not a winning entry. The value of the repo is the record of what did and
 
 | Path | Contents |
 |---|---|
-| `paper/` | Write-up draft: failure decomposition (localise x emit edit x edit correct), paired-by-task evaluation protocol, eight interventions that did not beat the control. `OUTLINE.md` maps every number to a source file. |
+| `paper/paper.md` | Final write-up (2026-12-11): failure decomposition (localise x emit edit x edit correct), paired-by-task evaluation protocol, eight interventions that did not beat the control. `OUTLINE.md` maps every number to a source file. |
 | `PROBLEMA.md`, `PLAN.md` | Problem statement and working protocol with stage gates. |
 | `results/runs.md` | Chronological log of every run and submission. |
 | `results/` | Summaries and decision rules fixed before each run (`first_edit/`, `runnable97*`, ...). Raw traces are not included. |
